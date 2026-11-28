@@ -11,8 +11,8 @@ This is a mobile-friendly frontend prototype only. It is not connected to Discor
 - Access-key management interface placeholder
 
 ## Important
-- No self-bot support or personal Discord user-token fields. Discord prohibits automating normal user accounts.
-- Never paste bot tokens into browser code or public website forms. Configure official bot tokens as server-side secrets/environment variables.
+self-bot support or personal Discord user-token fields. Discord prohibits automating normal user accounts.
+- paste bot tokens into browser code or public website forms. Configure official bot tokens as server-side secrets/environment variables.
 - 200% is a UI gain ceiling, not a promise of louder physical output. Add a limiter; extreme gain clips audio and can damage hearing.
 - YouTube playback/downloading must respect YouTube terms and copyright. Backend source support must be chosen accordingly.
 
